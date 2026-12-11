@@ -44,6 +44,8 @@
 
 ```
 Program
+```
+```
 class VacuumCleanerAgent:
     def __init__(self):
         self.location = "A"
@@ -95,11 +97,12 @@ agent.print_status()
 
 ```
 Output
+```
 
 
 <img width="640" height="207" alt="image" src="https://github.com/user-attachments/assets/27f6a9b1-1adb-42c9-806e-2685024ac24c" />
 
-```
+
 
 RESULT
 Thus the Developing AI Agent with PEAS Description was implemented using python programming.
